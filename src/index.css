@@ -1,0 +1,441 @@
+/* 기본 */
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans',
+    sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  background-color: #f9fafb;
+  color: #111827;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* 헤더 */
+.header {
+  background-color: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  padding: 1rem 2rem;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.nav h1 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #2563eb;
+}
+
+/* 버튼 공통 */
+.button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 0.375rem;
+  color: #ffffff;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.button-primary {
+  background-color: #2563eb;
+  width: 100%;
+  padding: 0.75rem;
+}
+
+.button-primary:hover {
+  background-color: #1d4ed8;
+}
+
+.button-secondary {
+  background-color: #e5e7eb;
+  color: #111827;
+}
+
+.button-secondary:hover {
+  background-color: #d1d5db;
+}
+
+.button-link {
+  background: none;
+  color: #2563eb;
+  font-weight: 600;
+  margin-left: 0.25rem;
+  padding: 0;
+}
+
+.button-link:hover {
+  text-decoration: underline;
+}
+
+/* 로그아웃 버튼 */
+.button-logout {
+  background-color: #ef4444;
+}
+
+.button-logout:hover {
+  background-color: #dc2626;
+}
+
+/* 삭제 버튼 */
+.button-danger {
+  background-color: #ef4444;
+  color: #ffffff;
+}
+
+.button-danger:hover {
+  background-color: #dc2626;
+}
+
+/* 지원하기 버튼 (카드 안) */
+.button-apply {
+  background-color: #2563eb;
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  border-radius: 0.375rem;
+  width: auto;
+  text-decoration: none;
+}
+
+.button-apply:hover {
+  background-color: #1d4ed8;
+}
+
+/* 인증 폼 공통 */
+.auth-form-container {
+  max-width: 400px;
+  margin: 4rem auto;
+  background-color: #ffffff;
+  padding: 2.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.auth-form-container h2 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+}
+
+.input-group {
+  margin-bottom: 1.25rem;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.375rem;
+  box-sizing: border-box;
+  background-color: #ffffff;
+}
+
+textarea.input {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.error-message {
+  color: #ef4444;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+/* 대시보드 헤더 */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.dashboard-header h2 {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+/* 활동 카드 그리드 */
+.activity-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+
+/* 활동 카드 */
+.activity-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.2s, transform 0.2s;
+  display: flex;
+  flex-direction: column;
+  min-height: 260px;
+}
+
+.activity-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.activity-card h3 {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.activity-content {
+  margin-top: 0.5rem;
+  margin-bottom: 1rem;
+  color: #4b5563;
+  line-height: 1.5;
+  white-space: pre-line;
+}
+
+/* 카드 안 버튼 묶음 (Admin 목록용) */
+.activity-card .action-row {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+/* 역량 태그 */
+.skill-tag {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  margin: 0.25rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  background-color: #e5e7eb;
+  font-weight: 500;
+}
+
+.skill-tag-match {
+  background-color: #bfdbfe;
+  color: #1e40af;
+}
+
+/* 매칭률 바 */
+.match-rate-bar-bg {
+  width: 100%;
+  background-color: #e5e7eb;
+  height: 8px;
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.match-rate-bar {
+  height: 100%;
+  border-radius: 9999px;
+  transition: width 0.5s ease-in-out;
+}
+
+/* 마이페이지 & 로드맵 공통 */
+.mypage-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.mypage-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.mypage-title {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.tab-menu {
+  display: flex;
+  border-bottom: 1px solid #e5e7eb;
+  margin-bottom: 2rem;
+}
+
+.tab-button {
+  padding: 1rem;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 1rem;
+  color: inherit;
+}
+
+.tab-button.active {
+  font-weight: bold;
+  border-bottom: 2px solid #2563eb;
+  color: #2563eb;
+}
+
+.info-box {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 0.5rem;
+  border: 1px solid #e5e7eb;
+  line-height: 1.8;
+}
+
+.info-box h3 {
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin-top: 0;
+}
+
+.form-box {
+  margin: 0 !important;
+  max-width: 100% !important;
+  box-shadow: none !important;
+  padding: 2rem;
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+}
+
+.form-box h3 {
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+.activity-list-item {
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  border: 1px solid #e5e7eb;
+  margin-bottom: 1rem;
+  position: relative;
+}
+
+.activity-type-badge {
+  background-color: #e0e7ff;
+  color: #3730a3;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+}
+
+.activity-title {
+  font-weight: bold;
+  margin: 0.75rem 0 0.25rem 0;
+  font-size: 1.125rem;
+}
+
+.activity-date {
+  color: #6b7280;
+  margin: 0;
+  font-size: 0.875rem;
+}
+
+.activity-desc {
+  margin-top: 0.75rem;
+  color: #374151;
+}
+
+.delete-button {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #9ca3af;
+  font-size: 1.25rem;
+  padding: 0.5rem;
+  line-height: 1;
+}
+
+/* 관리자 페이지 컨테이너 */
+.admin-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* 모바일 반응형 */
+@media (max-width: 640px) {
+  .container {
+    padding: 1rem;
+  }
+  .auth-form-container {
+    margin-top: 2rem;
+    padding: 1.5rem;
+  }
+  .nav h1 {
+    font-size: 1.25rem;
+  }
+  .mypage-title {
+    font-size: 1.5rem;
+  }
+  
+  div[style*='justify-content: space-between'] {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  div[style*='margin-left: auto'] {
+    margin-left: 0;
+    width: 100%;
+  }
+  div[style*='margin-left: auto'] > div {
+    width: 100%;
+  }
+  div[style*='margin-left: auto'] > div > .input {
+    width: 100%;
+  }
+}
+
+.admin-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+@media (max-width: 1024px) {
+  .admin-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .admin-grid { grid-template-columns: 1fr; }
+}
+
+/* 카테고리 배지 기본 */
+.activity-type-badge {
+  background-color: #e5e7eb; 
+  color: #111827;
+}
+
+/* 카테고리별 색상 (채용/인턴/공모전/자격증) */
+.badge-hire {             
+  background-color: #dbeafe; /* 하늘 */
+  color: #1e40af;
+}
+.badge-intern {           
+  background-color: #dcfce7; /* 연초록 */
+  color: #166534;
+}
+.badge-contest {          
+  background-color: #fee2e2; /* 살구/연빨강 */
+  color: #991b1b;
+}
+.badge-cert {             
+  background-color: #fef3c7; /* 크림 */
+  color: #92400e;
+}
+
